@@ -82,12 +82,6 @@ caesarx crack -f ciphertext.txt
 
 Output shows the top candidate, score breakdown, confidence level, and a ranked list of all 26 candidates.
 
-### Version
-
-```
-caesarx version
-```
-
 ## Project structure
 
 ```

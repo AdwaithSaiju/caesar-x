@@ -10,8 +10,6 @@ import (
 	"github.com/AdwaithSaiju/caesar-x/internal/crack"
 )
 
-const version = "0.3.0"
-
 func main() {
 	if len(os.Args) < 2 {
 		printUsage()
@@ -25,13 +23,6 @@ func main() {
 		cmdDecrypt()
 	case "crack":
 		cmdCrack()
-	case "version":
-		fmt.Println()
-		boxTop()
-		boxCenter(bold(cyanStr("CAESAR-X")))
-		boxCenter(dimStr("v" + version))
-		boxBot()
-		fmt.Println()
 	case "help", "-h", "--help":
 		printUsage()
 	default:
@@ -137,7 +128,7 @@ func printReport(ciphertext []byte, candidates []crack.Candidate, best crack.Can
 
 	// header box
 	boxTop()
-	boxCenter(bold(cyanStr("CAESAR-X  v0.3.0")))
+	boxCenter(bold(cyanStr("CAESAR-X")))
 	boxCenter(dimStr("Caesar Cipher Cryptanalysis"))
 	boxMid()
 	boxLine2("  cipher     ", bold("caesar"))
@@ -220,7 +211,7 @@ func printReport(ciphertext []byte, candidates []crack.Candidate, best crack.Can
 func printUsage() {
 	fmt.Println()
 	boxTop()
-	boxCenter(bold(cyanStr("CAESAR-X  v" + version)))
+	boxCenter(bold(cyanStr("CAESAR-X")))
 	boxCenter(dimStr("Caesar Cipher Cryptanalysis"))
 	boxMid()
 	boxLine("  usage:")
@@ -229,7 +220,6 @@ func printUsage() {
 	boxLine("    decrypt --key <N> <text>    Decrypt text")
 	boxLine("    crack <ciphertext>          Auto-crack")
 	boxLine("    crack -f <file>             Crack from file")
-	boxLine("    version                     Print version")
 	boxLine("    help                        This message")
 	boxBot()
 	fmt.Println()
