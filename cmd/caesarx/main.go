@@ -225,7 +225,6 @@ func printUsage() {
 	fmt.Println()
 }
 
-// fitText truncates s to max visible chars, adding "..." if needed.
 func fitText(s string, max int) string {
 	if max < 10 {
 		max = 10
