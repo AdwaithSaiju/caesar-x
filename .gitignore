@@ -1,0 +1,17 @@
+# Binaries
+/caesarx
+*.exe
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Temp
+/tmp/
